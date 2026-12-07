@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JARVIS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="graph" aria-label="Knowledge graph"></canvas>
+
+<div id="topbar">
+  <span class="brand">JARVIS</span>
+  <span class="badge" id="bDemo">…</span>
+  <span class="badge" id="bModel">model …</span>
+  <span class="badge" id="bVoice">voice …</span>
+  <span class="badge" id="bNotes"></span>
+</div>
+<div id="alerts" role="status" aria-live="polite"></div>
+
+<aside class="panel" id="left">
+  <section id="inspector"><p class="label">Inspector</p><p class="empty">Click a node to open it. Shift-click a second node to trace the shortest path.</p></section>
+  <section id="hubs"><p class="label">Top hubs</p><div id="hubList"></div></section>
+</aside>
+
+<aside id="right">
+  <section class="panel" id="filters"><p class="label">Filter</p><div id="filterList"></div></section>
+  <section class="panel" id="reactorWrap"><canvas id="reactor" width="380" height="380"></canvas><div id="stateLabel">idle</div></section>
+</aside>
+
+<section class="panel" id="cards" aria-live="polite"></section>
+
+<footer class="panel" id="bar">
+  <div id="caption"><span id="bars"></span><span id="captionText"></span></div>
+  <div id="askrow">
+    <input id="ask" type="text" autocomplete="off" spellcheck="false" aria-label="Ask JARVIS">
+    <button class="btn" id="bMic" title="Space">Mic</button>
+    <button class="btn" id="bMute" title="Mute spoken replies">Mute</button>
+    <button class="btn" id="bBrief">Brief</button>
+    <button class="btn" id="bPlan">Plan</button>
+    <button class="btn" id="bMem">Memory</button>
+  </div>
+  <p class="hint"><kbd>Space</kbd> mic on/off &nbsp; <kbd>Esc</kbd> stop talking &nbsp; <kbd>/</kbd> type &nbsp; shift-click = path &nbsp; scroll = zoom</p>
+</footer>
+
+<script src="graph.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

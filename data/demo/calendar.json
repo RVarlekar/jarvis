@@ -1,0 +1,30 @@
+[
+  {
+    "day": 0,
+    "time": "10:00",
+    "mins": 30,
+    "title": "Fieldnote handover prep with Jonah",
+    "client": "Fieldnote Coffee"
+  },
+  {
+    "day": 0,
+    "time": "14:00",
+    "mins": 45,
+    "title": "Harbor & Pine QA review",
+    "client": "Harbor & Pine"
+  },
+  {
+    "day": 1,
+    "time": "15:00",
+    "mins": 30,
+    "title": "Intro call: Tidewater Candles (Priya Nand)",
+    "client": null
+  },
+  {
+    "day": 2,
+    "time": "11:00",
+    "mins": 60,
+    "title": "Meridian Tea monthly sync",
+    "client": "Meridian Tea"
+  }
+]

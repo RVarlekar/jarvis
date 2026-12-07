@@ -1,0 +1,14 @@
+---
+type: meeting
+date: 2026-07-29
+client: Fieldnote Coffee
+---
+# 2026-07-29 Fieldnote Coffee Handover planning
+
+Meeting with [[Jonah Reyes]] of [[Fieldnote Coffee]] on 2026-07-29.
+
+Topic: Handover planning.
+Decision: Handover is 30 October with a recorded walkthrough.
+Next step: Draft the handover doc.
+
+Project: [[Fieldnote Subscriptions]]. Relevant: [[Launch Checklist]].
